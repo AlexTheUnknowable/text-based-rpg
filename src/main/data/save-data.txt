@@ -1,0 +1,10 @@
+3
+60
+45
+0
+100
+100
+100
+20
+Focus|Stat change|Self|1|(ATK+) Makes your next attack deal more damage to enemies.|35
+Apply Fire|Elemental|Self|1|Makes your next attack deal fire damage, and gives it a 25% chance to burn the target.|25

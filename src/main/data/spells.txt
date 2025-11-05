@@ -1,0 +1,8 @@
+Heal|Heal|Self|Heal yourself.|50
+Focus|Stat change|Self|(ATK+) Makes your next attack deal more damage to enemies.|35
+Guard|Stat change|Self|(DEF+) Makes you take less damage from enemy attacks. Lasts for 1 turn.|35
+Hinder|Stat change|Enemy|(ATK-) Makes an enemy's attacks deal less damage to you. Lasts until the end of this level.|35
+Intimidate|Stat change|Enemy|(DEF-) Makes an enemy take more damage from your attacks. Lasts until the end of this level.|35
+Apply Fire|Elemental|Self|Makes your next attack deal fire damage, and gives it a 25% chance to burn the target.|25
+Apply Water|Elemental|Self|Makes your next attack deal water damage, and gives it a 25% chance to freeze the target.|25
+Apply Grass|Elemental|Self|Makes your next attack deal grass damage, and gives it a 25% chance to bind the target.|25

@@ -1,0 +1,5 @@
+3|Head Fireman|Fire|120|0|100|300|Inferno,30,Fire
+3|Head Janitor|Water|120|0|100|300|Tsunami,30,Water
+3|Head Botanist|Grass|120|0|100|300|Overgrowth,30,Grass
+3|Manager|Basic|140|0|100|300|Stapler Gun,30,none
+3|Director|Basic|100|0|100|250|Layoff,50,none

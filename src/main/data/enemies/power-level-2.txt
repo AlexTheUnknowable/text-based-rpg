@@ -1,0 +1,3 @@
+2|Fireman|Fire|100|0|100|300|Fire Punch,30,Fire
+2|Janitor|Water|100|0|100|300|Water Blast,30,Water
+2|Botanist|Grass|100|0|100|300|Leaf Blade,30,Grass

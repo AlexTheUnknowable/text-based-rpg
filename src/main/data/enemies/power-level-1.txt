@@ -1,0 +1,2 @@
+1|Intern|Basic|125|0|100|250|Punch,15,none
+1|Office Worker|Basic|100|0|100|250|Clipboard Bash,20,none
