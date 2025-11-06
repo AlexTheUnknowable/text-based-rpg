@@ -1,6 +1,6 @@
 # Spellevator
 
-A text-based role-playing game I developed as my first Java program during the Tech Elevator coding bootcamp!
+A text-based role-playing game I developed as my first Java program during the Tech Elevator coding bootcamp, in Frbruary 2025!
 
 The goal of the game is to battle through 10 procedurally loaded levels of enemies, using elemental attacks and spells.
 
